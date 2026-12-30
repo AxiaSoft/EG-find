@@ -1,0 +1,15 @@
+name: NetheraxiaDragonEggFinder
+version: 1.0.0
+main: com.axiasoft.dragonfinder.DragonEggFinderPlugin
+api-version: '1.21'
+author: AxiaSoft
+description: Read-only search for placed dragon eggs in existing region chunks.
+commands:
+  finddragonegg:
+    description: Search existing chunks for dragon egg blocks.
+    usage: /finddragonegg [cancel]
+    permission: dragonfinder.use
+permissions:
+  dragonfinder.use:
+    description: Allows searching for dragon egg blocks.
+    default: op
