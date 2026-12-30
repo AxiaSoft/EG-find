@@ -5,11 +5,11 @@ A read-only **Paper** plugin that searches already-existing region files in ever
 **Owner-only:** `/finddragonegg` can be run exclusively by the server console or by the single player whose UUID is configured as `owner-uuid` in the plugin's `config.yml`. All search output (progress, results, found-egg locations) is sent **only** to that owner (or the console) — it is never broadcast to other players. Other players, including other OPs/admins, cannot use the command, get no tab-completion suggestions for it, and never see any of its output.
 
 ## Build
-Requires JDK 21+:
+Requires JDK 27 (the Gradle toolchain in `build.gradle` is set to 27; `options.release=21` keeps the output bytecode at Java 21, so the JAR still runs on Paper 1.21.8 / Java 21 servers):
 ```bash
 ./gradlew build
 ```
-On Windows use `gradlew.bat build` instead. The plugin JAR will be in `build/libs/` (`NetheraxiaDragonEggFinder-1.1.0.jar`). Dependencies (Paper API 1.21.8) are downloaded from the PaperMC Maven repository automatically.
+On Windows use `.\gradlew.bat build` in PowerShell (or `gradlew.bat build` in CMD), and make sure `JAVA_HOME` points to the JDK 27 root folder (without `\bin`) with its `bin` folder above any old Oracle `javapath` entries in `PATH`. The plugin JAR will be in `build/libs/` (`NetheraxiaDragonEggFinder-1.1.0.jar`); a prebuilt copy is also committed at the repository root. Dependencies (Paper API 1.21.8) are downloaded from the PaperMC Maven repository automatically.
 
 ## Install
 1. Stop the Netheraxia server.
