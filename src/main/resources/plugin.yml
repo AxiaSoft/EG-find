@@ -1,15 +1,16 @@
 name: NetheraxiaDragonEggFinder
-version: 1.0.0
+version: 1.1.0
 main: com.axiasoft.dragonfinder.DragonEggFinderPlugin
 api-version: '1.21'
 author: AxiaSoft
-description: Read-only search for placed dragon eggs in existing region chunks.
+description: Owner-only, read-only search for placed dragon eggs in existing region chunks.
 commands:
   finddragonegg:
-    description: Search existing chunks for dragon egg blocks.
+    description: Search existing chunks for dragon egg blocks (server owner only).
     usage: /finddragonegg [cancel]
-    permission: dragonfinder.use
+    permission: dragonfinder.owner
+    permission-message: ""
 permissions:
-  dragonfinder.use:
-    description: Allows searching for dragon egg blocks.
+  dragonfinder.owner:
+    description: Entry gate for /finddragonegg. In practice only the player whose UUID is configured as owner-uuid in config.yml can actually use it (plus the console).
     default: op
