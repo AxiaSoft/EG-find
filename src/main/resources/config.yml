@@ -1,0 +1,23 @@
+# ============================================================
+#  Netheraxia Dragon Egg Finder - OWNER ONLY configuration
+# ============================================================
+#
+# The ONLY player allowed to run /finddragonegg and receive
+# its output (progress, found eggs, locations) is the player
+# whose UUID is written below. The server console is always
+# allowed. Other players - including other OPs/admins -
+# cannot use the command and never see any search output.
+#
+# Leave this empty ("") = NO player can use the command yet
+# (console only). At startup the plugin prints the UUIDs of
+# all operators (OPs) to the CONSOLE (never in-game) so the
+# owner can copy their own UUID from there.
+#
+# Example:
+# owner-uuid: "069a79f4-44e9-4726-a5be-fca90e38aaf5"
+#
+# After changing this value, restart the server.
+# Note: the owner's player account must also be OP on the
+# server (the entry permission dragonfinder.owner defaults
+# to op); the UUID above is what restricts it to ONE person.
+owner-uuid: ""
