@@ -16,6 +16,12 @@ dependencies {
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(27)
     }
+}
+
+// Build with JDK 27, but emit Java 21 bytecode so the plugin still
+// runs on Paper 1.21.8 servers (which require a Java 21 runtime).
+tasks.withType(JavaCompile).configureEach {
+    options.release.set(21)
 }
